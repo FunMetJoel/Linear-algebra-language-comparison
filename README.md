@@ -7,3 +7,4 @@ Tested and working languages:
 - Julia
 - C++
 - R
+- Java

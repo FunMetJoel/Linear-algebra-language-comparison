@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\20254270\\Downloads\\ejml-all-0.43-javadoc.jar"
+    ]
+}
